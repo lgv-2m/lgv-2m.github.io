@@ -159,8 +159,6 @@ header_pages:
   - index.html
   - about.html
   - blog.html
-  - gazette.html
-  - cagnotte.html
 #  - categories.html
 #  - tags.html
 # Page default value
