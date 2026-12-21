@@ -6,7 +6,7 @@ excerpt: "De la Grèce à la Turquie..."
 layout: post
 ---
 
-Retrouvez la deuxième Pyvazette !
+Retrouvez la troisième Pyvazette !
 
 <p>
     <a href="/assets/pyvazettes/PYVAZETTE3.pdf" target="_blank">
